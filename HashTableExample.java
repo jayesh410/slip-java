@@ -10,7 +10,7 @@ class HashTableExample{
         for(int i=0;i<n;i++){
             System.out.println("enter employee name:");
             String name = sc.next();
-            System.out.print("Enter salary:")
+            System.out.print("Enter salary:");
         }
     }
 }
