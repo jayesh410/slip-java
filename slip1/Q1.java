@@ -266,7 +266,7 @@
 //         sc.add("Orange");
 
 //         System.out.println("Fruits in LinkedList: " + sc);
-//         System.out.println("Fruits in LinkedList: " + sc.hasPrevious);
+//         
 //         // System.out.println("\nFruits in reverse order:");
 //         // ListIterator<String> it = sc.listIterator(sc.size());
 //         // while (it.hasPrevious()) {
@@ -312,13 +312,62 @@
 //     }
 // }
 
-import java.util.Arrays;
+// import java.util.Arrays;
 
-public class Q1 {
-    public static void main(String[] args) {
-        int[] arr = new int[3];
-        for (int i = 0; i < 3; i++) arr[i] = Integer.parseInt(args[i]);
-        Arrays.sort(arr);
-        for (int num : arr) System.out.print(num + " ");
+// public class Q1 {
+//     public static void main(String[] args) {
+//         int[] arr = new int[3];
+//         for (int i = 0; i < 3; i++) arr[i] = Integer.parseInt(args[i]);
+//         Arrays.sort(arr);
+//         for (int num : arr) System.out.print(num + " ");
+//     }
+// }
+
+// import java.util.*;
+
+// class ZeroException extends Exception{
+//     ZeroException(String m){
+//     super(m);
+//     }
+// }
+// public class Q1{
+//     public static void main(String[] args){
+//         Scanner sc = new Scanner(System.in);
+//         System.out.println("enter a number ");
+//         int n = sc.nextInt();
+//         try {
+//             if(n==0){
+//                 throw new ZeroException("Number is zero");
+//             }else{
+//                 int fact=1;
+//                 for(int i=1;i<=n;i++){
+//                     fact*=i;
+//                 }
+//                 System.out.println(fact);
+//             }
+//         }catch(ZeroException e){
+//             System.out.println("error" + e.getMessage());
+//         }
+//         }
+// }
+import java.util.Scanner;
+import java.util.*;
+public class Q1{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Set<Integer> numbers = new TreeSet<Integer>();
+        System.out.println("enter a number");
+        for(int i=0;i<n;i++){
+            int num = sc.nextInt();
+            numbers.add(num);
+        }System.out.println("sorted uniquwe number sorted " + numbers);
+        int search = sc.nextInt();
+        if (numbers.contains(search)){
+            System.out.println("number found " + search);
+        }else{
+            System.out.println("not found " + search);
+        }       
     }
 }
+
